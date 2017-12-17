@@ -1,5 +1,7 @@
 Welcome to the customCheckbox wiki!
 
+[Check on Sassmeister for the output ](https://www.sassmeister.com/gist/671103b4aff5e9b8fde52b454d473400)
+
 ## Toggle button
 For customizing checkbox as a **toggle button**, add following in your html,
 `<input id="box2" type="checkbox">`
